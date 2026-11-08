@@ -11,6 +11,7 @@
 *://*.bing.com/search*Bonesaw*
 *://*.bing.com/search*Boys*in*the*Sand*
 *://*.bing.com/search*California*Kings*
+*://*.bing.com/search*Canadian*Sex*Trip*2*
 *://*.bing.com/search*Centurians*of*Rome*
 *://*.bing.com/search*Christophe*
 *://*.bing.com/search*Cougar*Queen*A*Tiger*King*Parody*
@@ -121,6 +122,7 @@
 *://*.duckduckgo.com/*q=*Bonesaw*
 *://*.duckduckgo.com/*q=*Boys*in*the*Sand*
 *://*.duckduckgo.com/*q=*California*Kings*
+*://*.duckduckgo.com/*q=*Canadian*Sex*Trip*2*
 *://*.duckduckgo.com/*q=*Centurians*of*Rome*
 *://*.duckduckgo.com/*q=*Christophe*
 *://*.duckduckgo.com/*q=*Cougar*Queen*A*Tiger*King*Parody*
@@ -231,6 +233,7 @@
 *://*.google.*/*q=*Bonesaw*
 *://*.google.*/*q=*Boys*in*the*Sand*
 *://*.google.*/*q=*California*Kings*
+*://*.google.*/*q=*Canadian*Sex*Trip*2*
 *://*.google.*/*q=*Centurians*of*Rome*
 *://*.google.*/*q=*Christophe*
 *://*.google.*/*q=*Cougar*Queen*A*Tiger*King*Parody*
@@ -341,6 +344,7 @@
 *://*.youtube.com/results*search_query=*Bonesaw*
 *://*.youtube.com/results*search_query=*Boys*in*the*Sand*
 *://*.youtube.com/results*search_query=*California*Kings*
+*://*.youtube.com/results*search_query=*Canadian*Sex*Trip*2*
 *://*.youtube.com/results*search_query=*Centurians*of*Rome*
 *://*.youtube.com/results*search_query=*Christophe*
 *://*.youtube.com/results*search_query=*Cougar*Queen*A*Tiger*King*Parody*
@@ -451,6 +455,7 @@
 *://*/*Bonesaw*
 *://*/*Boys*in*the*Sand*
 *://*/*California*Kings*
+*://*/*Canadian*Sex*Trip*2*
 *://*/*Centurians*of*Rome*
 *://*/*Christophe*
 *://*/*Cougar*Queen*A*Tiger*King*Parody*
