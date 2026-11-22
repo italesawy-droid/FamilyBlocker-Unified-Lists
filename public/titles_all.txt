@@ -41,7 +41,9 @@
 2030
 2030 – Aufstand der Alten
 2036 Origin Unknown
+2036: Nexus Dawn
 2047 - Sights of Death
+2048: Nowhere to Run
 2050
 2067
 2069: A Sex Odyssey
@@ -51,6 +53,7 @@
 20th Century Boys 2: The Last Hope
 2149: The Aftermath
 21st Birthday Facial
+24 Hours to Live
 28 Weeks Later
 28 Years Later
 28 Years Later: The Bone Temple
@@ -95,6 +98,7 @@ A Cold Night's Death
 A Connecticut Yankee
 A Connecticut Yankee in King Arthur's Court
 A Cosmic Christmas
+A feladat
 A Fire in the Sky
 A for Andromeda
 A Foundling
@@ -102,13 +106,14 @@ A Funny Thing Happened on the Way to Thor's Hammer
 A Kid in Aladdin's Palace
 A Kid in King Arthur's Court
 A Knight in Camelot
-A Matter of Life and Death
-A Message from Mars
 A Message From Mars
+A Message from Mars
 A Midsummer Night’s Lewd Dream
 A Night at the Adonis
 A Novice at X-rays
 A Nymphoid Barbarian in Dinosaur Hell
+A Quiet Place
+A Rough Draft
 A Shaun the Sheep Movie: Farmageddon
 A Sound of Thunder
 A Thousand Kisses Deep
@@ -186,14 +191,12 @@ Age of Dinosaurs
 Age of Tomorrow
 Agent 505 - Todesfalle Beirut
 Agent Carter
-Agent for H.A.R.M.
 AI Love You
 Ai no Corrida
 Ainoa
 Air Doll
 Air Hawks
 Airlock, or How to Say Goodbye in Space
-Airplane II: The Sequel
 Akhil
 Akira
 Alerta, alta tensión
@@ -249,6 +252,7 @@ Alien: Ore
 Alien: Specimen
 Alienator
 Alienoid
+Alienoid 2
 Aliens in the Attic
 Aliens in the Wild, Wild West
 Aliens vs Avatars
@@ -304,6 +308,8 @@ Androids Dream
 Andromedia
 Andy Colby's Incredible Adventure
 Ang Panday
+Ang panday IV
+Ang panday: Ikatlong yugto
 Angel of H.E.A.T.
 Angels Fallen
 Angry Video Game Nerd: The Movie
@@ -321,6 +327,7 @@ Another Earth
 Another Wild Idea
 Ant-Man and the Wasp
 Ant-Man and the Wasp: Quantumania
+Antaramasa
 Antariksham 9000 KMPH
 Anti-Clock
 Antibirth
@@ -458,6 +465,7 @@ Backside to the Future II
 Bacurau
 Bad Channels
 Bad Girls from Mars
+Bad Taste
 Baffled!
 Bait 3D
 Bang Bang Baby
@@ -471,7 +479,6 @@ Basic Instinct
 Basic Instinct 2
 Batang X
 Batman & Mr. Freeze: SubZero
-Batman Beyond: Return of the Joker
 Batman Beyond: The Movie
 Batman Ninja
 Batman v Superman: Dawn of Justice – Ultimate Edition
@@ -543,6 +550,7 @@ Beyond Witch Mountain
 Bharathan Effect
 Big Ass Spider!
 Big Guns
+Big Meat Eater
 Big Wars
 BigBug
 Bigfoot
@@ -552,6 +560,7 @@ Bikini Planet
 Bill & Ted Face the Music
 Bill & Ted's Excellent Adventure
 Billy Frankenstein
+Biohazard: The Alien Force
 Bionic Boy
 BIONICLE: The Legend Reborn
 Birdboy: The Forgotten Children
@@ -581,6 +590,7 @@ Blade II
 Blade Runner
 Blade: Trinity
 Blake of Scotland Yard
+Blame!
 Bleeding Steel
 BlinkyTM
 Bliss
@@ -612,6 +622,7 @@ Body of Evidence
 Body Snatchers
 Body Troopers
 Boggy Creek II: And the Legend Continues
+Bokeh
 Bombshell
 Bone Eater
 Bonesaw
@@ -759,7 +770,6 @@ City Beneath the Sea
 City Limits
 City of Ember
 City Under Siege
-City Under the Sea
 Clara
 Class of 1984
 Class of 1999
@@ -769,7 +779,6 @@ Class of Nuke 'Em High 2: Subhumanoid Meltdown
 Class of Nuke 'Em High 3: The Good, the Bad and the Subhumanoid
 Clockstoppers
 Cloned
-Cloned: The Recreator Chronicles
 Close Encounters of the Fourth Kind: Infestation from Mars
 Close Encounters of the Third Kind
 Cloud Atlas
@@ -786,6 +795,7 @@ Codename: Kids Next Door: Operation: I.N.T.E.R.V.I.E.W.S.
 Codename: Kids Next Door: Operation: Z.E.R.O.
 Coherence
 Cold Harvest
+Cold Skin
 Collective Invention
 Collider
 Color of Night
@@ -1017,6 +1027,7 @@ Desaparecidos
 Descent
 Desire (2011)
 Desire 2011
+Desolasi
 Destination Inner Space
 Destination Moon
 Destroy All Monsters
@@ -1061,6 +1072,7 @@ District 13
 District 13: Ultimatum
 District 9
 Disturbing Behavior
+Division of Existence
 Diya Aur Toofan
 DNA
 Doctor of Doom
@@ -1085,7 +1097,6 @@ Doomsday Machine
 Doomsday Prophecy
 Doomwatch
 Doors
-Doppelgänger
 Doraemon: Nobita and the Birth of Japan 2016
 Doraemon: Nobita and the Green Giant Legend
 Doraemon: Nobita and the New Steel Troops—Winged Angels
@@ -1105,7 +1116,6 @@ Dr Jekyll & Mistress Hyde
 Dr. Alien
 Dr. Caligari
 Dr. Cyclops
-Dr. Goldfoot and the Bikini Machine
 Dr. Jekyll and Mr. Hyde
 Dr. Ketel
 Dr. M
@@ -1129,7 +1139,6 @@ Dragon Fighter
 Dragon Fire
 Dragon Fury
 Dragonball Evolution
-Dragonfight
 Dragonfly
 Dream Team
 Dreamcatcher
@@ -1191,6 +1200,8 @@ Empire of the Ants
 Empire of the Sharks
 Empress Vampire
 En Rathathin Rathame
+En tu cabeza
+Encounter
 Encounters in the Deep
 Encrypt
 End of the World
@@ -1226,6 +1237,7 @@ Eternity
 Euphoria
 Europa Report
 Eva
+Evacuate from the 21st Century
 Evangelion: 1.0 You Are (Not) Alone
 Evangelion: 2.0 You Can (Not) Advance
 Evangelion: 3.0 You Can (Not) Redo
@@ -1248,6 +1260,7 @@ Expect No Mercy
 Expelled from Paradise
 Explorers
 Exterminators of the Year 3000
+Extinct
 Extinction
 Extracted
 Extraterrestrial
@@ -1303,8 +1316,10 @@ Final Yamato
 Fire in the Sky
 Fire Maidens from Outer Space
 Fire Serpent
+Fire Twister
 Firebird 2015 AD
 Firehead
+Firequake
 Firestarter
 First Dawn
 First Man into Space
@@ -1316,8 +1331,6 @@ Fist of the North Star: Raoh Side Story Junai Arc
 Five
 Five Weeks in a Balloon
 Flash Gordon
-Flash Gordon's Trip to Mars
-Flash Gordon: The Greatest Adventure of All
 Flashman
 Flatland
 Flatliners
@@ -1366,16 +1379,17 @@ Frankenstein: The True Story
 Frankenweenie
 Franklyn
 Frat House Cream
-Freaked
 Freaks
 Freaks of Nature
 Freaks Part II
 Free Fall
+Free Guy
 Freedom 2000
 Freejack
 Frequencies
 Frequency
 Frequently Asked Questions About Time Travel
+Fresh Kill
 Fried Barry
 Friend of the World
 Friendship's Death
@@ -1422,7 +1436,6 @@ G.I. Joe: Retaliation
 G.I. Joe: The Movie
 G.I. Joe: The Rise of Cobra
 G.I. Samurai
-Ga, Ga: Glory to Heroes
 Gagamboy
 Galactic Gigolo
 Galax
@@ -1430,7 +1443,6 @@ Galaxina
 Galaxis
 Galaxy Express 999
 Galaxy of Terror
-Galaxy Quest
 Galaxy Turnpike
 Galis: The Journey to Astra
 Game Over
@@ -1450,11 +1462,9 @@ Gangster World
 Gantz
 Gantz: O
 Gantz: Perfect Answer
-Gappa: The Triphibian Monster
 Garden of the Dead
 Garm Wars: The Last Druid
 Garuda
-Gas-s-s-s
 Gaspar Noe Love
 Gaspar Noé Love
 Gatchaman
@@ -1467,6 +1477,7 @@ Generation Last
 Generation P
 Generation X
 Genesis II
+Genocidal Organ
 Genocide
 Gen¹³
 Geostorm
@@ -1563,7 +1574,6 @@ Gorath
 Gorgo
 Gosenzo-sama Banbanzai!
 Gothicmade
-Grabbers
 Graduation Afternoon
 Graveyard Shift
 Great Mazinger vs. Getter Robo
@@ -1579,17 +1589,18 @@ Gryphon
 Gröna gubbar från Y.R.
 Guardianes de la dimensión prohibida
 Guardians
+Guardians of the Galaxy Vol. 3
+Guardians of the Tomb
+Guest from the Future
 Gugusse and the Automaton
 Guided Mouse-ille
 Gulliver's Travels
 Gundam
-Gundam Neo Experience 0087: Green Divers
 Gunhed
 Guyver: Dark Hero
 Gwen, or the Book of Sand
 Gypsy Life
 H. G. Wells' The Shape of Things to Come
-H. G. Wells' The War of the Worlds
 H. G. Wells' War of the Worlds
 Habitat
 Hack Job
@@ -1598,12 +1609,12 @@ Half the World
 Half-Life
 Halloween III: Season of the Witch
 Halo 4: Forward Unto Dawn
-Halo Legends
 Hammerhead: Shark Frenzy
 Hangar 18
 Happiness Is a Warm Gun
 Happy Accidents
 Happy Death Day
+Happy Death Day 2U
 Happy End
 Harbinger Down
 Hard In Love
@@ -1612,7 +1623,6 @@ Hard to Be a God
 Hardcore Henry
 Hardware
 Hardwired
-Haredevil Hare
 Harlock: Space Pirate
 Harrison Bergeron
 Harry and the Hendersons
@@ -1626,6 +1636,7 @@ Headspace
 Health Warning
 Heart of a Dog
 Heartbeeps
+Heat in the Night
 Heatstroke
 Heaven on One's Head
 Heavy Metal 2000
@@ -1712,6 +1723,7 @@ Hulk: Where Monsters Dwell
 Human Lost
 Humanity's End
 Humanoids from the Deep
+Hungry for you
 Hunter Prey
 Hydrozagadka
 Hyper Sapien: People from Another Star
@@ -1750,7 +1762,6 @@ Ice
 Ice Age: Collision Course
 Ice Planet
 Ice Soldiers
-Ice Spiders
 Ice Twisters
 Iceman
 Idaho Transfer
@@ -1773,6 +1784,7 @@ In the Country of Last Things
 In the Dust of the Stars
 In the Earth
 In the Realm of the Senses
+In the Shadow of the Moon
 In Time
 In Your Eyes
 InAlienable
@@ -1803,6 +1815,7 @@ Interceptor Force 2
 Interface
 Interstella 5555: The 5tory of the 5ecret 5tar 5ystem
 Interstellar
+Intimate Enemy
 Into Pitch Black
 Into The Darkness
 Inuyasha the Movie: Affections Touching Across Time
@@ -1812,7 +1825,6 @@ Inuyashiki
 Invader
 Invader Zim: Enter the Florpus!
 Invaders from Mars
-Invaders from the Deep
 Invasion
 Invasion from Inner Earth
 Invasion of Astro-Monster
@@ -1835,7 +1847,6 @@ Irkutz 88
 Iron Girl
 Iron Girl: Ultimate Weapon
 Iron Invader
-Iron Man
 Iron Man 2
 Iron Man 3
 Iron Man: Rise of Technovore
@@ -1867,6 +1878,7 @@ Item 47
 Ivan Vasilievich: Back to the Future
 Jaane Hoga Kya
 Jackpot
+Jackrabbit
 Jade
 Jai Karnataka
 Jaithra Yaathra
@@ -2000,6 +2012,7 @@ Kingdom of the Planet of the Apes
 Kingdom of the Spiders
 Kingsglaive: Final Fantasy XV
 Kiss Me Deadly
+Kiss-Off
 Knight Rider 2000
 Knightriders
 Knights
@@ -2074,6 +2087,7 @@ Land of Doom
 Land of the Blind
 Land of the Dead
 Land of the Lost
+Landlock
 Landscape with Invisible Hand
 Lara Croft: Tomb Raider
 Larva
@@ -2096,6 +2110,7 @@ Lathe of Heaven
 Latitude Zero
 Lavalantula
 Lazer Team
+Lazer Team 2
 Le Collectionneur de cerveaux
 Le Dernier Combat
 Le Dernier Homme
@@ -2104,7 +2119,6 @@ Le Prix du Danger
 Lebanon
 Leeches!
 Left Behind: The Movie
-Legend of Dinosaurs & Monster Birds
 Legend of the Millennium Dragon
 Lego Star Wars: Bombad Bounty
 Lego Star Wars: The Quest for R2-D2
@@ -2124,6 +2138,7 @@ Leviathan
 LFO
 Lie with Me
 Lie With Me 2005
+Life Guidance
 Life Returns
 Life Without Soul
 Lifeforce
@@ -2157,15 +2172,16 @@ Lobster Man from Mars
 Loch Ness Terror
 Lockout
 Locusts: The 8th Plague
-Logan's Run
 Lolita 2000
 Long Distance
 Long Distance Wireless Photography
+Long Story Short
 Looker
 Looney Tunes: Back in Action
 Looper
 Lord of the Flies
 Lords of the Deep
+Lorenz Fractal
 Los astronautas
 Los autómatas de la muerte
 Los jaguares contra el invasor misterioso
@@ -2186,6 +2202,7 @@ Lovable Zanies II
 Love
 Love (2015)
 Love 2015
+Love and Lies
 Love and Lust
 Love and Monsters
 Love Gaspar Noe
@@ -2201,6 +2218,7 @@ Luna
 Luna Rosa: The 7th Ascension of Atabey
 Lunarcop
 Lunopolis
+Lur eta Amets
 M.M.P.R.
 M3GAN
 Maanga
@@ -2231,6 +2249,7 @@ Man in Outer Space
 Man in the Box
 Man in the Moon
 Man Made Monster
+Man Underground
 Man with the Screaming Brain
 Man with the Transplanted Brain
 Man with Two Lives
@@ -2346,6 +2365,7 @@ Minchagi Nee Baralu
 Mind Ripper
 Mind Trap
 Mindgame
+MindGamers
 Mindstorm
 Mindwarp
 Mine Games
@@ -2360,7 +2380,6 @@ Miss Mend
 Miss Peregrine's Home for Peculiar Children
 Missile to the Moon
 Missing Link
-Mission Galactica: The Cylon Attack
 Mission Pakal to Mars
 Mission Stardust
 Mission to Mars
@@ -2476,8 +2495,8 @@ Nambiar
 Nariz loca
 Nation Awakes
 Natural City
-Nausicaä of the Valley of the Wind
 Nazis at the Center of the Earth
+Needle in a Timestack
 Negadon: The Monster from Mars
 Neighbours
 Nemesis
@@ -2533,6 +2552,7 @@ Nineteen
 Nineteen Eighty-Four
 Ninja Apocalypse
 Nirvana
+Nirvanna the Band the Show the Movie
 No Blade of Grass
 No Escape
 No Help Needed
@@ -2573,6 +2593,7 @@ O-Solar Meow
 Oblivion
 Oblivion 2: Backlash
 Occupation
+Oceanus: Act One
 Octaman
 Odysseus und die Sterne
 Official Denial
@@ -2596,6 +2617,7 @@ Operation Ganymed
 Operation Sandman
 Operazione Goldman
 Orbit Ever After
+Orbiter 9
 Ordinary Failures
 Origin: Beyond the Impact
 Origin: Spirits of the Past
@@ -2617,6 +2639,7 @@ Outlaw of Gor
 Outpost 37
 Outside the Wire
 Override
+Ovnis en Zacapa
 Oxygen
 P.R.O.B.E.
 P.U.N.K.S.
@@ -2637,7 +2660,6 @@ Parallel
 Parallels
 Paranoia 1.0
 Parasite
-Parasite Eve
 Parts per Billion
 Parts: The Clonus Horror
 Pasaporte a la muerte
@@ -2668,13 +2690,10 @@ Phaethon, the Son of the Sun
 Phantasm
 Phantasm II
 Phantasm III: Lord of the Dead
-Phantasm IV: Oblivion
 Phantom from Space
-Phantoms
 Phase IV
 Phenomena
 Phenomenon
-Philadelphia Experiment II
 Philipp Traum
 Phineas and Ferb the Movie: Across the 2nd Dimension
 Phoenix
@@ -2685,12 +2704,12 @@ Piano Lesson
 Pig
 Pigsy
 Pilot
+Pink Zone
 Pinkfong & Baby Shark's Space Adventure
 Pinocchio 3000
 Piranha
 Piranha 3D
 Piranha 3DD
-Piranha II: The Spawning
 Piranha Sharks
 Piranhaconda
 Pixel Perfect
@@ -2744,6 +2763,7 @@ Polvo de ángel
 Polygon
 Pontypool
 Poor Things
+Porn Stars from Mars
 Porn Wars – Episode I
 Porobashinee
 Port Sinister
@@ -2779,6 +2799,7 @@ Project ALF
 Project Almanac
 Project Fear
 Project Genesis: Crossclub 2
+Project Ghazi
 Project GoGo Boy
 Project Hail Mary
 Project Lazarus
@@ -2830,7 +2851,6 @@ Race to Witch Mountain
 Radar Men from the Moon
 Radio Free Albemuth
 Radio Patrol
-Radioactive Dreams
 Raging Sharks
 Raiders of the Living Dead
 Raiders of the Lost Arse
@@ -2923,6 +2943,7 @@ Revenge of the Stepford Wives
 Revenge Quest
 Reventa de esclavas
 Reversion
+Revolt
 Revolt in the Stars
 Rewind
 Riddles of the Sphinx
@@ -2941,7 +2962,6 @@ RoboCop
 RoboCop 2
 RoboCop 3
 Roboflash Warrior
-RoboGeisha
 Robosapien: Rebooted
 Robot & Frank
 Robot Jox
@@ -2962,7 +2982,6 @@ Rocket's Red Glare
 Rocket-bye Baby
 RocketMan
 Rocketship X-M
-Rodan
 Roddenberry's Trek
 Roedores
 Rogue Squadron
@@ -3071,6 +3090,7 @@ Settlers
 Sex and Lucia
 Sex Files: Pleasureville
 Sex Freaks
+Sex Trek III: The Wrath of Bob
 Sexbots: Programmed For Pleasure
 Sexmission
 Sexykiller
@@ -3116,6 +3136,7 @@ Short Circuit 2
 Showdown at Area 51
 Showgirls
 Shuffle
+Si las mujeres mandaran
 Si Nightmare
 Sign Here
 Signal One
@@ -3177,7 +3198,6 @@ Snowpiercer
 Socialisation of a Bull
 Solar Attack
 Solar Crisis
-Solarbabies
 Solaris
 Soldier
 Solis
@@ -3210,7 +3230,6 @@ Space Brothers
 Space Chimps
 Space Chimps 2: Zartog Strikes Back
 Space Cop
-Space Cowboys
 Space Dancing!
 Space Dogs: Return to Earth
 Space Invasion of Lapland
@@ -3266,7 +3285,6 @@ Spider-Man 2
 Spider-Man 3
 Spider-Man Strikes Back
 Spider-Man: Brand New Day
-Spider-Man: No Way Home - The More Fun Stuff Version
 SpiderBabe
 Spiderhead
 Spiders
@@ -3286,6 +3304,7 @@ Sputnik
 Spy Kids: All the Time in the World
 Squirm
 Srdečný pozdrav ze zeměkoule
+SriValli
 Sssssss
 Stacy
 Stage V
@@ -3336,7 +3355,6 @@ Star Whores
 Star Worms
 Star Wreck: In the Pirkinning
 Starchaser: The Legend of Orin
-Starcrash
 Starfish
 Starflight: The Plane That Couldn't Land
 Stargate
@@ -3436,7 +3454,6 @@ Superman/Batman: Apocalypse
 Superman/Shazam!: The Return of Black Adam
 Superman: Doomsday
 Superman: Red Son
-Superman: The Mad Scientist
 Supernova
 Supersonic Man
 Superzan El Invencible
@@ -3456,6 +3473,7 @@ Sword Art Online Progressive: Aria of a Starless Night
 Sword Art Online Progressive: Scherzo of Deep Night
 Sword Kill
 Sync
+Synchronic
 Synchronicity
 Syngenor
 T-Force
@@ -3499,6 +3517,7 @@ Tehran 2121 AD
 Teito Monogatari Gaiden
 Tekken
 Teknolust
+Teleios
 Tell-Tale
 Tempbot
 Tenet
@@ -3667,7 +3686,6 @@ The Case of the Morituri Divisions
 The Castle of Fu Manchu
 The Cat
 The Cat from Outer Space
-The Cathedral
 The Cave
 The Cell
 The Cell 2
@@ -3689,7 +3707,6 @@ The Cold Dark
 The Cold Room
 The Colony
 The Colossus of New York
-The Computer Wore Tennis Shoes
 The Confederation: The People Make History
 The Congress
 The Conquest of the Pole
@@ -3719,6 +3736,7 @@ The Cyclops
 The Damned
 The Dark
 The Dark Hour
+The Dark Resurgence: A Star Wars Story
 The Dark Side
 The Dark Side of the Moon
 The Darkest Hour
@@ -3746,6 +3764,7 @@ The Devil's Man
 The Devil's Rock
 The Devil-Doll
 The Disappearance of Haruhi Suzumiya
+The Disastrous Life of Saiki K.
 The Discovery
 The Divergent Series: Allegiant
 The Divergent Series: Insurgent
@@ -3762,6 +3781,7 @@ The Eclipse, or the Courtship of the Sun and Moon
 The Eden Formula
 The Emoji Movie
 The Empire
+The End Begins
 The End of Eternity
 The End of Evangelion
 The End of It
@@ -3797,7 +3817,6 @@ The Flash
 The Flesh Eaters
 The Flight of Mr. McKinley
 The Flight that Disappeared
-The Flu
 The Fluffer
 The Fly
 The Fly II
@@ -3840,7 +3859,6 @@ The Giver
 The Gladiators
 The Golden Bird
 The Grave Robbers
-The Great Big World and Little Children
 The Great Movie Robbery
 The Great Space Adventure
 The Great Wall
@@ -3848,8 +3866,8 @@ The Green Hornet
 The Green Slime
 The Grim Adventures of the Kids Next Door
 The Guardians of the Galaxy Holiday Special
+The Guest Room
 The Guyver
-The H-Man
 The Hamburg Syndrome
 The Handmaid's Tale
 The Handmaiden
@@ -3917,6 +3935,7 @@ The Invisible Ray
 The Invisible Woman
 The Iron Giant
 The Iron Superman
+The Irregular at Magic High School: The Movie – The Girl Who Summons the Stars
 The Island
 The Island at the Top of the World
 The Island of Doctor Agor
@@ -3926,7 +3945,6 @@ The Jacket
 The Jailers
 The Jensen Project
 The Jungle Captive
-The Killer
 The Killer Shrews
 The King of Fighters
 The Knight of the Dragon
@@ -3954,7 +3972,6 @@ The Last Sentinel
 The Last Seven
 The Last Shag
 The Last Starfighter
-The Last War
 The Lathe of Heaven
 The Lazarus Effect
 The Leech Woman
@@ -3982,10 +3999,10 @@ The Mad Ghoul
 The Mad Monster
 The Magnetic Monster
 The Man from Earth
+The Man from Earth: Holocene
 The Man from Nowhere
 The Man from Planet X
 The Man Who Changed His Mind
-The Man Who Could Cheat Death
 The Man Who Could Work Miracles
 The Man Who Fell to Earth
 The Man Who Thought Life
@@ -4097,8 +4114,7 @@ The Power
 The Powerpuff Girls Movie
 The Predator
 The President's Analyst
-The President's Staff
-The Princess Blade
+The Price of Life
 The Prodigies
 The Projected Man
 The Prototype
@@ -4149,7 +4165,6 @@ The Scam Artist
 The Scream
 The Sea of Perdition
 The Sea of Tranquility
-The Second Arrival
 The Secret Children
 The Secret Kingdom
 The Secret of Dr. Mabuse
@@ -4181,6 +4196,7 @@ The Source
 The Space Between Us
 The Space Children
 The Space Voyage
+The Sperminator
 The Spirit of '76
 The SpongeBob Movie: Sponge Out of Water
 The Spring
@@ -4255,7 +4271,6 @@ The Unborn
 The Underwater City
 The Unearthly
 The Unknown Purple
-The Uranus Experiment
 The Valley of Gwangi
 The Vanishing Man
 The Vanishing Private
@@ -4267,8 +4282,6 @@ The Violation of Jessica Darlin
 The Violation of Missy
 The Visitor
 The Visitor from the Future
-The Visitors
-The Visitors II: The Corridors of Time
 The Voice from the Sky
 The Void
 The Voyeurs
@@ -4307,10 +4320,9 @@ They Bite
 They Came from Beyond Space
 They Cloned Tyrone
 They Live
-They Nest
 They Saved Hitler's Brain
 Things to Come
-This Ain't Avatar XXX
+Things Will Be Different
 This Ain’t Star Trek 3 XXX: This Is a Parody
 This Ain’t Star Trek XXX
 This Ain’t Star Trek XXX 2: The Butterfly Effect
@@ -4338,6 +4350,7 @@ Time Bandits
 Time Beings: Extreme Time Travel Conspiracies
 Time Changer
 Time Chasers
+Time Freak
 Time Lapse
 Time Machine
 Time Machine: The Journey Back
@@ -4361,7 +4374,6 @@ Timeline
 Timelock
 Timequest
 Timer
-Timerider: The Adventure of Lyle Swann
 Timescape
 Timeslip
 Timestalkers
@@ -4381,11 +4393,14 @@ Tokyo: The Last Megalopolis
 Tokyo: The Last War
 Tom et Lola
 Tomei Ningen
+Tomorrow and Tomorrow
 Tomorrow I'll Wake Up and Scald Myself with Tea
+Tomorrow Is Today
 Toomorrow
 Total Corruption
 Total Reality
 Total Retribution
+Totally Killer
 Toto
 Touchback
 Touched by the Unknown
@@ -4401,7 +4416,6 @@ Trancers: City of Lost Angels
 Transaction Planet
 Transfer
 Transformers: Rise of the Beasts
-Transmorphers
 Transmorphers: Fall of Man
 Transplant of a Brain
 Trapped by Television
@@ -4467,7 +4481,6 @@ Under the Constellation Gemini
 Under the Seas
 Under the Skin
 Under The Veil
-Underdog
 Underworld
 Unearthly Stranger
 Unfaithful
@@ -4494,18 +4507,15 @@ untitled Star Trek film
 untitled Star Wars film
 Up Front
 Upgrade
-Upload
 Upside Down
 Upstream Color
 Upír z Feratu
 Urban Explorer
 Urraca
 Uru in Blue
-Urusei Yatsura 2: Beautiful Dreamer
 V for Vendetta
 Valley of the Dragons
 Valérian and the City of a Thousand Planets
-Vampire Hunter D
 Vampiro, guerrero de la noche
 Vampyre Nation
 Vanishing Waves
@@ -4526,6 +4536,8 @@ Victor Frankenstein
 Vidocq
 Village of the Damned
 Village of the Giants
+Vingyani
+Vinveli Payana Kurippugal
 Vinyl
 Viral
 Virtual Encounters
@@ -4539,17 +4551,16 @@ Virus
 Virus: Extreme Contamination
 Visit to a Small Planet
 Visita al pasado
-Visitors from the Galaxy
 Vitreous Flower Destroys the World
 Vivarium
 Viyabari
 Voices of a Distant Star
+Volition
 Voltar the Invincible
 Voltron
 Voltron: The End
 Vortex
 Voyage of the Rock Aliens
-Voyage to the Bottom of the Sea
 Voyage to the Planet of Prehistoric Women
 Voyage to the Prehistoric Planet
 Voyager from the Unknown
@@ -4564,7 +4575,6 @@ War of the Planets
 War of the Satellites
 War of the Worlds - The True Story
 War of the Worlds 2: The Ending of World War
-War of the Worlds 2: The Next Wave
 War of the Worlds: Goliath
 War with the Salamanders
 Warlords of Atlantis
@@ -4583,13 +4593,13 @@ Wax or the Discovery of Television Among the Bees
 Waxwork II: Lost in Time
 Way...Way Out
 We Ate the Children Last
-We're Back! A Dinosaur's Story
 Weaponized
 Webs
 Wedding Picture
 Wedlock
 Weird Science
 Welcome to Blood City
+Welcome to Willits
 Weltraumschiff 1 startet...
 Westworld
 Wham! Bam! Thank You, Spaceman!
@@ -4606,6 +4616,7 @@ When Worlds Collide
 Where the Early Bird Catches
 Whit Monday
 White Dwarf
+Who
 Who Is Julia?
 Who Wants to Kill Jessie?
 Who?
@@ -4662,11 +4673,7 @@ Y Tu Mama Tambien
 Y Tu Mamá También
 Y2KAGE
 Yak: The Giant King
-Yakuza Weapon
 Yamato: The New Voyage
-Yellow
-Yesterday
-Yesterday Was a Lie
 Yesterday Wonder I Was
 Yesterday's Target
 Yogi and the Invasion of the Space Bears
@@ -4679,32 +4686,27 @@ Your Name
 Z for Zachariah
 Z.P.G.
 Z7 Operation Rembrandt
-Zaat
 Zack Snyder's Justice League
 Zanox
 Zapped Again!
 Zardoz
-Zarkorr! The Invader
 Zebraman
 Zeiram
 Zenitram
 Zenon: Girl of the 21st Century
-Zenon: The Zequel
 Zenon: Z3
 Zero
 Zero, Zero
 Zero-One Others: Kamen Rider Metsuboujinrai
 Zerograd
-Zeta One
 Zinda Laash
 Zodiac: Signs of the Apocalypse
+Zoe
 Zombeavers
 Zombie Self-Defense Force
 Zombie Slayers
-Zombies of the Stratosphere
 Zona Invadida
 Zone
-Zone 39
 Zone 414
 Zone Troopers
 Zoo zéro
@@ -4716,11 +4718,14 @@ Zygote
 Échenme al gato
 Équation à un inconnu
 Ökozid
-Ömer the Tourist in Star Trek
+آيرون مان
 أحلام
+أد أسترا
 أرض الغد
 أطفال الرجال
 أفاتار
+أفاتار 4
+أفاتار: النار والرماد
 أفاتار: درب المياه
 أنا الحقير 2
 أي شيء على الإطلاق
@@ -4781,6 +4786,7 @@ Zygote
 الوولفيرين
 اليوم السادس
 باتمان وروبن
+بامبلبي
 باي
 بحر أزرق عميق
 برتقالة آلية
@@ -4827,6 +4833,7 @@ Zygote
 دوني داركو
 ذا تيرميناتور
 ذا ماتريكس 4
+رامبيج
 رجال ذو بزات سوداء 2
 رجال ذو بزات سوداء 3
 رجال ذوو بزات سوداء

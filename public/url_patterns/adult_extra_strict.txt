@@ -54,6 +54,7 @@
 *://*.bing.com/search*Girlvana*4*
 *://*.bing.com/search*Grunts*
 *://*.bing.com/search*Hard*In*Love*
+*://*.bing.com/search*Heat*in*the*Night*
 *://*.bing.com/search*Him*
 *://*.bing.com/search*Honorable*Discharge*
 *://*.bing.com/search*Hotel*Italia*
@@ -64,6 +65,7 @@
 *://*.bing.com/search*Jumper*
 *://*.bing.com/search*Justice*
 *://*.bing.com/search*Kansas*City*Trucking*Co*
+*://*.bing.com/search*Kiss-Off*
 *://*.bing.com/search*L*A*Zombie*
 *://*.bing.com/search*LA*Plays*Itself*
 *://*.bing.com/search*Lebanon*
@@ -98,6 +100,7 @@
 *://*.bing.com/search*The*House*of*Morecock*
 *://*.bing.com/search*The*Men*I*Wanted*
 *://*.bing.com/search*The*MILF*Masseuse*
+*://*.bing.com/search*The*Sperminator*
 *://*.bing.com/search*The*Surprise*of*a*Knight*
 *://*.bing.com/search*The*Violation*of*Jessica*Darlin*
 *://*.bing.com/search*The*Violation*of*Missy*
@@ -165,6 +168,7 @@
 *://*.duckduckgo.com/*q=*Girlvana*4*
 *://*.duckduckgo.com/*q=*Grunts*
 *://*.duckduckgo.com/*q=*Hard*In*Love*
+*://*.duckduckgo.com/*q=*Heat*in*the*Night*
 *://*.duckduckgo.com/*q=*Him*
 *://*.duckduckgo.com/*q=*Honorable*Discharge*
 *://*.duckduckgo.com/*q=*Hotel*Italia*
@@ -175,6 +179,7 @@
 *://*.duckduckgo.com/*q=*Jumper*
 *://*.duckduckgo.com/*q=*Justice*
 *://*.duckduckgo.com/*q=*Kansas*City*Trucking*Co*
+*://*.duckduckgo.com/*q=*Kiss-Off*
 *://*.duckduckgo.com/*q=*L*A*Zombie*
 *://*.duckduckgo.com/*q=*LA*Plays*Itself*
 *://*.duckduckgo.com/*q=*Lebanon*
@@ -209,6 +214,7 @@
 *://*.duckduckgo.com/*q=*The*House*of*Morecock*
 *://*.duckduckgo.com/*q=*The*Men*I*Wanted*
 *://*.duckduckgo.com/*q=*The*MILF*Masseuse*
+*://*.duckduckgo.com/*q=*The*Sperminator*
 *://*.duckduckgo.com/*q=*The*Surprise*of*a*Knight*
 *://*.duckduckgo.com/*q=*The*Violation*of*Jessica*Darlin*
 *://*.duckduckgo.com/*q=*The*Violation*of*Missy*
@@ -276,6 +282,7 @@
 *://*.google.*/*q=*Girlvana*4*
 *://*.google.*/*q=*Grunts*
 *://*.google.*/*q=*Hard*In*Love*
+*://*.google.*/*q=*Heat*in*the*Night*
 *://*.google.*/*q=*Him*
 *://*.google.*/*q=*Honorable*Discharge*
 *://*.google.*/*q=*Hotel*Italia*
@@ -286,6 +293,7 @@
 *://*.google.*/*q=*Jumper*
 *://*.google.*/*q=*Justice*
 *://*.google.*/*q=*Kansas*City*Trucking*Co*
+*://*.google.*/*q=*Kiss-Off*
 *://*.google.*/*q=*L*A*Zombie*
 *://*.google.*/*q=*LA*Plays*Itself*
 *://*.google.*/*q=*Lebanon*
@@ -320,6 +328,7 @@
 *://*.google.*/*q=*The*House*of*Morecock*
 *://*.google.*/*q=*The*Men*I*Wanted*
 *://*.google.*/*q=*The*MILF*Masseuse*
+*://*.google.*/*q=*The*Sperminator*
 *://*.google.*/*q=*The*Surprise*of*a*Knight*
 *://*.google.*/*q=*The*Violation*of*Jessica*Darlin*
 *://*.google.*/*q=*The*Violation*of*Missy*
@@ -387,6 +396,7 @@
 *://*.youtube.com/results*search_query=*Girlvana*4*
 *://*.youtube.com/results*search_query=*Grunts*
 *://*.youtube.com/results*search_query=*Hard*In*Love*
+*://*.youtube.com/results*search_query=*Heat*in*the*Night*
 *://*.youtube.com/results*search_query=*Him*
 *://*.youtube.com/results*search_query=*Honorable*Discharge*
 *://*.youtube.com/results*search_query=*Hotel*Italia*
@@ -397,6 +407,7 @@
 *://*.youtube.com/results*search_query=*Jumper*
 *://*.youtube.com/results*search_query=*Justice*
 *://*.youtube.com/results*search_query=*Kansas*City*Trucking*Co*
+*://*.youtube.com/results*search_query=*Kiss-Off*
 *://*.youtube.com/results*search_query=*L*A*Zombie*
 *://*.youtube.com/results*search_query=*LA*Plays*Itself*
 *://*.youtube.com/results*search_query=*Lebanon*
@@ -431,6 +442,7 @@
 *://*.youtube.com/results*search_query=*The*House*of*Morecock*
 *://*.youtube.com/results*search_query=*The*Men*I*Wanted*
 *://*.youtube.com/results*search_query=*The*MILF*Masseuse*
+*://*.youtube.com/results*search_query=*The*Sperminator*
 *://*.youtube.com/results*search_query=*The*Surprise*of*a*Knight*
 *://*.youtube.com/results*search_query=*The*Violation*of*Jessica*Darlin*
 *://*.youtube.com/results*search_query=*The*Violation*of*Missy*
@@ -498,6 +510,7 @@
 *://*/*Girlvana*4*
 *://*/*Grunts*
 *://*/*Hard*In*Love*
+*://*/*Heat*in*the*Night*
 *://*/*Him*
 *://*/*Honorable*Discharge*
 *://*/*Hotel*Italia*
@@ -508,6 +521,7 @@
 *://*/*Jumper*
 *://*/*Justice*
 *://*/*Kansas*City*Trucking*Co*
+*://*/*Kiss-Off*
 *://*/*L*A*Zombie*
 *://*/*LA*Plays*Itself*
 *://*/*Lebanon*
@@ -542,6 +556,7 @@
 *://*/*The*House*of*Morecock*
 *://*/*The*Men*I*Wanted*
 *://*/*The*MILF*Masseuse*
+*://*/*The*Sperminator*
 *://*/*The*Surprise*of*a*Knight*
 *://*/*The*Violation*of*Jessica*Darlin*
 *://*/*The*Violation*of*Missy*
