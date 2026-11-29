@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "FamilyBlockerUnified",
-  "generated_utc": "2026-11-22T10:40:38Z",
+  "generated_utc": "2026-11-29T11:26:58Z",
   "client_note_ar": "استخدم هذا الملف في برنامج ويندوز لعرض التصنيفات كـ CheckBox ثم تحميل الملفات النسبية المطلوبة فقط.",
   "paths_are_relative_to_repo_root": true,
   "all_files": {
@@ -22,9 +22,9 @@
     "titles": {
       "path": "public/titles_all.txt",
       "exists": true,
-      "bytes": 91689,
-      "sha256": "c0cfa72d1caf920bbc5cf627b21beca3972b109130ae2d79f090225b6fb2c7de",
-      "items": 4919
+      "bytes": 90418,
+      "sha256": "d67863911f2adb84a0b301dac92036edfabe9344bfe1b4cd2434abafb10a8fbb",
+      "items": 4892
     },
     "keywords": {
       "path": "public/keywords_all.txt",
@@ -36,9 +36,9 @@
     "url_patterns": {
       "path": "public/url_patterns_all.txt",
       "exists": true,
-      "bytes": 1052831,
-      "sha256": "ce702584db6ff8a8a8e78f23ee072e4634fe7a1a74e09e7a6a024a6413b6bf34",
-      "items": 25035
+      "bytes": 1043588,
+      "sha256": "4d3bbb9c67e10911a4190adb5015eadefb205634df6d63ce8f580f9b6081a52d",
+      "items": 24905
     }
   },
   "categories": [
@@ -73,9 +73,9 @@
         "titles": {
           "path": "public/titles/adult_core.txt",
           "exists": true,
-          "bytes": 87772,
-          "sha256": "adfde0b8fbb435ef2df114aa3ee94560690759b8a373b48cd7d0bf0825984f47",
-          "items": 4697
+          "bytes": 86501,
+          "sha256": "35adb81960cfa733a994f52d3432f5b800f18f58639a75686e07c965c2f2d437",
+          "items": 4670
         },
         "keywords": {
           "path": "public/keywords/adult_core.txt",
@@ -87,9 +87,9 @@
         "url_patterns": {
           "path": "public/url_patterns/adult_core.txt",
           "exists": true,
-          "bytes": 988060,
-          "sha256": "2cf8e6985a225906b8f10f7b11ad60b34d10750134812aaf6fb7ba76c0802c03",
-          "items": 23475
+          "bytes": 978817,
+          "sha256": "310edce306ab8fa3417dcbe6e229cb3b4fcdae5d1688468fdf066db26b7fd4d6",
+          "items": 23345
         }
       }
     },
@@ -251,22 +251,22 @@
       "path": "familyblocker_sources_report.tsv",
       "exists": true,
       "bytes": 629,
-      "sha256": "3487b5f461be01670de3cd4f4dbb23d1ce3576cab2726c996c7f4178905fcbc6",
+      "sha256": "d3cb6c2bfa6d172d1b3ed1d0f1a364fd42446915963dbdc850241511b0575919",
       "items": 5
     },
     "titles_sources": {
       "path": "blocked_titles_sources_report.tsv",
       "exists": true,
       "bytes": 649,
-      "sha256": "974c2581bf010537b0238be97d1160c098546eca77984c73bea35708cb1040f8",
+      "sha256": "78d4137badba2702aa98bd2cb540408355e3e0604aa6e15ca8ce933503be40a6",
       "items": 8
     },
     "titles_by_category": {
       "path": "blocked_titles_by_category.tsv",
       "exists": true,
-      "bytes": 230990,
-      "sha256": "9a36da477ac4031ba4f090e1d3517270582e3ac8779d3c54feb06ca7ed5820f5",
-      "items": 4922
+      "bytes": 228963,
+      "sha256": "f73ef9d78e2d257788e267a9d67093a330852a3a97889e933b7ce0349db5f51f",
+      "items": 4895
     }
   },
   "backward_compatible_root_outputs": {
@@ -287,9 +287,9 @@
     "blocked_titles": {
       "path": "blocked_titles.txt",
       "exists": true,
-      "bytes": 91689,
-      "sha256": "c0cfa72d1caf920bbc5cf627b21beca3972b109130ae2d79f090225b6fb2c7de",
-      "items": 4919
+      "bytes": 90418,
+      "sha256": "d67863911f2adb84a0b301dac92036edfabe9344bfe1b4cd2434abafb10a8fbb",
+      "items": 4892
     },
     "blocked_keywords": {
       "path": "blocked_keywords.txt",
@@ -301,9 +301,9 @@
     "generated_url_patterns": {
       "path": "generated_url_patterns.txt",
       "exists": true,
-      "bytes": 1052831,
-      "sha256": "ce702584db6ff8a8a8e78f23ee072e4634fe7a1a74e09e7a6a024a6413b6bf34",
-      "items": 25035
+      "bytes": 1043588,
+      "sha256": "4d3bbb9c67e10911a4190adb5015eadefb205634df6d63ce8f580f9b6081a52d",
+      "items": 24905
     }
   }
 }
